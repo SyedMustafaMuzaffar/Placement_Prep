@@ -58,3 +58,4 @@ The application should be running on `http://localhost:3000`.
 - **AI Resume Builder**: Generate professional resumes (Mock AI integration).
 - **Readiness Dashboard**: Track your progress and scores.
 # Placement-Hub
+# Placement_Prep
